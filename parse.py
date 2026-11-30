@@ -27,8 +27,10 @@ class Parse:
             prices = self.soup.find_all("div",class_="price")
             for i in range(len(titles)):
                 title = titles[i].text
+                print(title)
                 price = prices[i].span.text 
                 price = int(price.replace(" ","").replace("\xa0",""))
                 self.arr.append(ProductBase(title=title,price=price))
+                self.log.save_log(f"Парсинг товара {title}, {price}")
         return self.arr
 
