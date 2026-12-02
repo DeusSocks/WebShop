@@ -8,3 +8,4 @@ orm_obj = ORM()
 orm_obj.add_product_all(data)
 
 #КОД ОТ ЧУВАКА 1
+#КОД ОТ ЧУВАКА 2
