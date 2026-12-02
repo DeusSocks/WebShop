@@ -7,3 +7,6 @@ print(data)
 orm_obj = ORM()
 orm_obj.add_product_all(data)
 
+#ТЕСТОВАЯ СТРОЧКА
+
+#ЧУВАК 2
