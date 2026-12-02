@@ -8,3 +8,5 @@ orm_obj = ORM()
 orm_obj.add_product_all(data)
 
 #ТЕСТОВАЯ СТРОЧКА
+
+#ЧУВАК1
