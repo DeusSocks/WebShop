@@ -4,7 +4,7 @@ from bs4 import BeautifulSoup
 from model import Product, ProductBase
 from logger import Logger
 
-
+#ТЕСТОВАЯ СТРОЧКА 2
 
 class Parse:
     def __init__(self, url:str):
