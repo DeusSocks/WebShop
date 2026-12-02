@@ -4,6 +4,8 @@ from model import Product, ProductBase
 from sqlmodel import SQLModel
 from logger import Logger
 
+#ТЕСТОВАЯ СТРОЧКА 2
+
 class ORM:
     def __init__(self):
         self.engine = create_engine("sqlite:///data.db")
