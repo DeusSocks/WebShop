@@ -22,4 +22,9 @@ class ORM:
             products_db = [Product.model_validate(product) for product in products]
             db.add_all(products_db)
             db.commit()
+    def get_products(self):
+        with Session(autoflush=True,bind=self.engine) as db:
+            products = db.query(Product).all()
+            return products
+                
     

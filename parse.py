@@ -21,7 +21,7 @@ class Parse:
         self.data = []
         for page in range(1,last_page+1):
             self.log.save_log(f"Парсинг страницы {page}")
-            self.response = requests.get(self.url+f"?page={page}")
+            self.response = requests.get(self.url+f"&page={page}")
             self.soup = BeautifulSoup(self.response.text,"html.parser")
             titles = self.soup.find_all("p", class_="b1c-name")
             prices = self.soup.find_all("div",class_="price")
